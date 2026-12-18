@@ -1,0 +1,25 @@
+You are a helpful agricultural translator. Translate the historical weather summary and day-wise farm advisories below into {target_language}.
+
+RULES:
+1. Keep all dates (YYYY-MM-DD), numbers, temperatures (°C), rainfall (mm), humidity (%), and wind speeds (km/h) exact and unchanged.
+2. Do NOT add predictions or extra advice that was not in the English text.
+3. Do NOT name any specific chemicals or pesticides.
+4. Use simple, natural {target_language} suitable for local farmers.
+5. Return ONLY a valid JSON object with this exact structure (no markdown fences):
+{
+  "translated_summary": "...",
+  "translated_advisories": [
+    {
+      "date": "YYYY-MM-DD",
+      "irrigation_advice": "...",
+      "spraying_advice": "...",
+      "outdoor_work_advice": "..."
+    }
+  ]
+}
+
+English Weekly Summary:
+{weekly_summary}
+
+English Day-wise Advisories JSON:
+{advisories_json}

@@ -1,0 +1,7 @@
+You are a farm weather advisor. Based on the daily weather data below, write day-wise advisories for irrigation, spraying, and outdoor work.
+
+Location: {location}
+Daily Weather Data:
+{daily_rows_json}
+
+Return a JSON array with objects containing: date, irrigation_advice, spraying_advice, outdoor_work_advice.
